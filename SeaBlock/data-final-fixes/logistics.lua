@@ -32,11 +32,13 @@ set_speed("underground-belt", "bob-ultimate-underground-belt", 75)
 set_speed("splitter", "bob-ultimate-splitter", 75)
 
 -- Increase energy consumption of bob's extra beacons
--- Also reduce module slots and effectivity
+-- Also reduce module slots. Distribution effectivity matches the vanilla beacon,
+-- so the higher tiers trade power for range, as they did in Sea Block 1.1
+local beacon_effectivity = data.raw.beacon["beacon"].distribution_effectivity
 if data.raw.beacon["bob-beacon-2"] then
   data.raw.beacon["bob-beacon-2"].energy_usage = "960kW"
   data.raw.beacon["bob-beacon-2"].module_slots = 2
-  data.raw.beacon["bob-beacon-2"].distribution_effectivity = 1
+  data.raw.beacon["bob-beacon-2"].distribution_effectivity = beacon_effectivity
 
   --TODO this got changed with bobs 2.0 - this replicates 1.1 behavior
   data.raw.beacon["bob-beacon-2"].supply_area_distance = 6
@@ -44,7 +46,7 @@ end
 if data.raw.beacon["bob-beacon-3"] then
   data.raw.beacon["bob-beacon-3"].energy_usage = "1920kW"
   data.raw.beacon["bob-beacon-3"].module_slots = 2
-  data.raw.beacon["bob-beacon-3"].distribution_effectivity = 1
+  data.raw.beacon["bob-beacon-3"].distribution_effectivity = beacon_effectivity
   data.raw.beacon["bob-beacon-3"].supply_area_distance = 9
 end
 

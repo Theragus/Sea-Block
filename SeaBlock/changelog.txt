@@ -1,4 +1,12 @@
 ---------------------------------------------------------------------------------------------------
+Version: 2.1.22
+Date: 2026-12-15
+  Balancing:
+    - Beacon 2 and Beacon 3 now have the same distribution effectivity as the vanilla beacon (1.5)
+      - Since Factorio 2.0 they had 1.0 while the vanilla beacon had 1.5, so the higher tiers
+        were weaker per beacon despite costing more and using 2x and 4x the power
+      - The higher tiers keep their longer range, which is their upgrade, as in Sea Block 1.1
+---------------------------------------------------------------------------------------------------
 Version: 2.1.21
 Date: 2026-11-25
   Bugfixes:
